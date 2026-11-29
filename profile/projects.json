@@ -3,37 +3,32 @@
     {
       "name": "llm-mini-infer",
       "url": "https://github.com/HemanthChowdaryBezawada/llm-mini-infer",
-      "description": "LLM inference server; open-source engineering contributions."
+      "focus": "Open-source LLM inference infrastructure."
     },
     {
       "name": "citerag",
       "url": "https://github.com/HemanthChowdaryBezawada/citerag",
-      "description": "Document RAG API with verifiable citations."
+      "focus": "Document RAG API with verifiable citations."
     },
     {
       "name": "Storyscape_app",
       "url": "https://github.com/HemanthChowdaryBezawada/Storyscape_app",
-      "description": "Android augmented-reality storytelling application."
+      "focus": "Android augmented-reality storytelling."
     },
     {
       "name": "geospatial-measurement-api",
       "url": "https://github.com/HemanthChowdaryBezawada/geospatial-measurement-api",
-      "description": "FastAPI geospatial processing and measurement service."
+      "focus": "Geospatial processing and measurement API."
     },
     {
       "name": "PDD-VersionLearn",
       "url": "https://github.com/HemanthChowdaryBezawada/PDD-VersionLearn",
-      "description": "Product and software development project."
+      "focus": "Product development and software engineering."
     }
   ],
-  "private": [
-    {
-      "name": "Career-Ops",
-      "description": "Personal AI-assisted job search and career operations platform."
-    },
-    {
-      "name": "AR StoryScape (development workspace)",
-      "description": "Additional development work; only disclose at a high level."
-    }
-  ]
+  "private_names_only": [
+    "modern-vita-spark",
+    "hcd-portfolio-canvas"
+  ],
+  "privacy_note": "Private names may be shown in the profile; do not fetch or publish private repository contents or activity."
 }
