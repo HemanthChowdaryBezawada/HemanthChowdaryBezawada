@@ -45,11 +45,11 @@ Currently exploring:
 </div>
 
 <!-- ACTIVITY:START -->
-- **PullRequest** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-28
-- **Push** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
-- **Push** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
-- **IssueComment** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-26
-- **IssueComment** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-26
+- **Pull requests** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-28
+- **Commits** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
+- **Commits** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
+- **Issues** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-26
+- **Issues** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-26
 <!-- ACTIVITY:END -->
 
 ### Tools I work with
