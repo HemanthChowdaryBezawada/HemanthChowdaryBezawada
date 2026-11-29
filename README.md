@@ -3,11 +3,11 @@
 
 # Hemanth Chowdary
 
-**Software Engineering · Applied AI · Building in public**
+**Software Engineering · Applied AI · Open Source**
 
-I build practical software, explore how systems work, and contribute to open source.
+I build practical software, explore how systems work, and learn by contributing.
 
-[Portfolio](https://github.com/HemanthChowdaryBezawada/portfolio) · [GitHub](https://github.com/HemanthChowdaryBezawada) · [Email](mailto:hemanthbezawada7@gmail.com)
+[GitHub](https://github.com/HemanthChowdaryBezawada) · [Selected work](#selected-work) · [Engineering activity](#engineering-activity)
 
 </div>
 
@@ -15,24 +15,26 @@ I build practical software, explore how systems work, and contribute to open sou
 
 ### About
 
-I'm a computer science graduate interested in backend engineering, developer infrastructure, and applied AI. I enjoy understanding unfamiliar codebases, improving existing software, and turning ideas into working systems.
+I'm a computer science graduate interested in building useful software and understanding the systems behind it. My work and learning span backend engineering, AI applications, data, and developer tooling.
 
-Currently focused on:
+Currently exploring:
 - **Software engineering:** Python, SQL, Node.js, APIs, data structures and algorithms.
 - **AI & systems:** LLM applications, retrieval-augmented generation, and inference infrastructure.
-- **Open source:** learning through real issues, code reviews, tests, and maintainable contributions.
+- **Open source:** unfamiliar codebases, good first issues, tests, code reviews, and maintainable contributions.
 
 ### Selected work
 
-| Project | What it explores |
+| Project | Focus |
 |---|---|
-| [llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) | Open-source work around an LLM inference server and its developer experience. |
-| [citerag](https://github.com/HemanthChowdaryBezawada/citerag) | A retrieval-augmented generation API for document question answering with citations. |
-| [AR StoryScape](https://github.com/HemanthChowdaryBezawada/Storyscape_app) | An Android AR storytelling application. |
-| [Geospatial Measurement API](https://github.com/HemanthChowdaryBezawada/geospatial-measurement-api) | A FastAPI service for geospatial file processing and geometry measurements. |
-| [VersionLearn](https://github.com/HemanthChowdaryBezawada/PDD-VersionLearn) | Product and software development work. |
+| [llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) | Open-source engineering work around LLM inference infrastructure. |
+| [citerag](https://github.com/HemanthChowdaryBezawada/citerag) | A document RAG API with verifiable citations. |
+| [AR StoryScape](https://github.com/HemanthChowdaryBezawada/Storyscape_app) | An Android augmented-reality storytelling application. |
+| [Geospatial Measurement API](https://github.com/HemanthChowdaryBezawada/geospatial-measurement-api) | FastAPI service for geospatial file processing and measurements. |
+| [VersionLearn](https://github.com/HemanthChowdaryBezawada/PDD-VersionLearn) | Product development and software engineering. |
 
-<sub>Some projects are maintained privately or as collaborative work; links above point only to repositories that are currently public.</sub>
+**Selected private work:** `modern-vita-spark` · `hcd-portfolio-canvas`
+
+<sub>Private project names are shared intentionally; source code, private activity, and repository metrics are not exposed.</sub>
 
 ### Engineering activity
 
@@ -43,18 +45,18 @@ Currently focused on:
 </div>
 
 <!-- ACTIVITY:START -->
-_Activity is generated automatically from public GitHub events. The first scheduled run will populate this section._
+_Activity will be refreshed automatically from public GitHub events._
 <!-- ACTIVITY:END -->
 
-### Technologies
+### Tools I work with
 
-**Languages:** Python · SQL · JavaScript / Node.js
+**Languages:** Python · SQL · Node.js
 
-**Working with:** FastAPI · Git · GitHub Actions · PostgreSQL · REST APIs · LLM / RAG tooling
+**Ecosystem:** FastAPI · PostgreSQL · Git · GitHub Actions · REST APIs · LLM / RAG tooling
 
 ---
 
 <div align="center">
-<sub>Always learning. Always shipping. Updated automatically by GitHub Actions.</sub>
+<sub>Learning in public · Building with intent · Updated automatically</sub>
 </div>
 <!-- PROFILE:END -->
