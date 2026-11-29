@@ -32,7 +32,6 @@ Currently exploring:
 | [Geospatial Measurement API](https://github.com/HemanthChowdaryBezawada/geospatial-measurement-api) | FastAPI service for geospatial file processing and measurements. |
 | [VersionLearn](https://github.com/HemanthChowdaryBezawada/PDD-VersionLearn) | Product development and software engineering. |
 
-**Selected private work:** `modern-vita-spark` · `hcd-portfolio-canvas`
 
 <sub>Private project names are shared intentionally; source code, private activity, and repository metrics are not exposed.</sub>
 
