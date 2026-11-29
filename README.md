@@ -36,11 +36,11 @@ Currently exploring:
 
 <sub>Private project names are shared intentionally; source code, private activity, and repository metrics are not exposed.</sub>
 
-### Engineering activity
+### Activity overview
 
 <div align="center">
 
-<img src="./assets/activity.svg" alt="Recent public GitHub activity" width="100%" />
+<img src="./assets/activity.svg" alt="Recent public GitHub contribution overview" width="100%" />
 
 </div>
 
