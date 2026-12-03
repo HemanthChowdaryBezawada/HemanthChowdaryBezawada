@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
 <title id="title">Activity overview</title>
-<desc id="desc">Repositories with recent public contributions and event mix: 0 percent code review, 25 percent commits, 42 percent issues, and 33 percent pull requests.</desc>
+<desc id="desc">Repositories with recent public contributions and event mix: 0 percent code review, 31 percent commits, 38 percent issues, and 31 percent pull requests.</desc>
 <rect x="1" y="1" width="1198" height="428" rx="10" fill="#05070d" stroke="#b7c0cd" stroke-width="1.7"/>
 <text x="34" y="55" fill="#f3f4f6" font-family="Arial, sans-serif" font-size="24" font-weight="600">Activity overview</text>
 <line x1="600" y1="28" x2="600" y2="402" stroke="#b7c0cd" stroke-width="1.5"/>
@@ -8,21 +8,21 @@
   <rect x="37" y="103" width="25" height="25" rx="3" fill="none" stroke="#aeb7c5" stroke-width="2"/>
   <path d="M42 109h15M42 115h15M42 121h9M44 128v7l5-3 5 3v-7" fill="none" stroke="#aeb7c5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="78" y="123" fill="#f3f4f6" font-family="Arial, sans-serif" font-size="23" font-weight="600">Contributed to</text>
-  <text x="66" y="153" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">deftinfer/llm-mini-infer</text><text x="66" y="211" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">HemanthChowdaryBezawada/llm-mini-…</text><text x="66" y="269" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">HemanthChowdaryBezawada/RR_Hackat…</text><text x="66" y="327" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">GuiDobelin/citerag</text>
+  <text x="66" y="153" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">HemanthChowdaryBezawada/Employee_…</text><text x="66" y="211" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">deftinfer/llm-mini-infer</text><text x="66" y="269" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">HemanthChowdaryBezawada/llm-mini-…</text><text x="66" y="327" fill="#79baff" font-family="Arial, sans-serif" font-size="23" font-weight="600">HemanthChowdaryBezawada/RR_Hackat…</text>
   <text x="42" y="380" fill="#8994a5" font-family="Arial, sans-serif" font-size="12">Recent 28-day window · Public repositories only</text>
 </g>
 <g>
   <line x1="748" y1="222" x2="1032" y2="222" stroke="#35db72" stroke-width="3.5" stroke-linecap="round"/>
   <line x1="890" y1="82" x2="890" y2="362" stroke="#35db72" stroke-width="3.5" stroke-linecap="round"/>
-  <polygon points="890.0,222.0 945.4,222.0 890.0,265.6 857.0,222.0" fill="#35db72" fill-opacity=".45" stroke="#35db72" stroke-width="2"/>
-  <circle cx="890.0" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="945.4" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="890.0" cy="265.6" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="857.0" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/>
+  <polygon points="890.0,222.0 940.2,222.0 890.0,262.9 849.1,222.0" fill="#35db72" fill-opacity=".45" stroke="#35db72" stroke-width="2"/>
+  <circle cx="890.0" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="940.2" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="890.0" cy="262.9" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/><circle cx="849.1" cy="222.0" r="6" fill="#f8fafc" stroke="#35db72" stroke-width="4"/>
   <text x="890" y="34" text-anchor="middle" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">0%</text>
   <text x="890" y="59" text-anchor="middle" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">Code review</text>
-  <text x="726" y="210" text-anchor="end" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">25%</text>
+  <text x="726" y="210" text-anchor="end" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">31%</text>
   <text x="726" y="236" text-anchor="end" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">Commits</text>
-  <text x="1050" y="210" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">42%</text>
+  <text x="1050" y="210" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">38%</text>
   <text x="1050" y="236" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">Issues</text>
-  <text x="890" y="390" text-anchor="middle" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">33%</text>
+  <text x="890" y="390" text-anchor="middle" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">31%</text>
   <text x="890" y="415" text-anchor="middle" fill="#b9c1ce" font-family="Arial, sans-serif" font-size="21">Pull requests</text>
 </g>
 </svg>
