@@ -44,11 +44,11 @@ Currently exploring:
 </div>
 
 <!-- ACTIVITY:START -->
+- **Commits** · [HemanthChowdaryBezawada/beep-job-feed-api](https://github.com/HemanthChowdaryBezawada/beep-job-feed-api) · 2026-12-09
 - **Commits** · [HemanthChowdaryBezawada/Employee_Data_Synchronization_SAP_Integration](https://github.com/HemanthChowdaryBezawada/Employee_Data_Synchronization_SAP_Integration) · 2026-12-01
 - **Pull requests** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-28
 - **Commits** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
 - **Commits** · [HemanthChowdaryBezawada/llm-mini-infer](https://github.com/HemanthChowdaryBezawada/llm-mini-infer) · 2026-11-26
-- **Issues** · [deftinfer/llm-mini-infer](https://github.com/deftinfer/llm-mini-infer) · 2026-11-26
 <!-- ACTIVITY:END -->
 
 ### Tools I work with
